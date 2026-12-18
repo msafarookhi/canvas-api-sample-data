@@ -1,0 +1,25 @@
+[
+  {
+    "id": 0,
+    "name": "",
+    "sortable_name": "",
+    "last_name": "",
+    "first_name": "",
+    "short_name": "",
+    "sis_user_id": "",
+    "sis_import_id": 0,
+    "integration_id": "",
+    "login_id": "",
+    "avatar_url": "",
+    "avatar_state": "",
+    "enrollments": [
+      "Enrollment"
+    ],
+    "email": "",
+    "locale": "",
+    "last_login": "",
+    "time_zone": "",
+    "bio": "",
+    "pronouns": ""
+  }
+]

@@ -1,0 +1,98 @@
+[
+  {
+    "id": 91042,
+    "name": "Maya Lin",
+    "sortable_name": "Lin, Maya",
+    "last_name": "Lin",
+    "first_name": "Maya",
+    "short_name": "Maya Lin",
+    "sis_user_id": "A16482910",
+    "sis_import_id": 4402,
+    "integration_id": "TSN-A16482910",
+    "login_id": "mlin@ucsd.edu",
+    "avatar_url": "https://ucsd.test.instructure.com/images/thumbnails/91042/avatar.png",
+    "avatar_state": "approved",
+    "enrollments": [
+      {
+        "id": 102401,
+        "user_id": 91042,
+        "course_id": 54321,
+        "type": "StudentEnrollment",
+        "role": "StudentEnrollment",
+        "enrollment_state": "active",
+        "sis_user_id": "A16482910",
+        "course_section_id": 77101
+      }
+    ],
+    "email": "mlin@ucsd.edu",
+    "locale": "en",
+    "last_login": "2026-12-17T08:15:42Z",
+    "time_zone": "America/Los_Angeles",
+    "bio": "Undergraduate student, Molecular and Cell Biology.",
+    "pronouns": "she/her"
+  },
+  {
+    "id": 91088,
+    "name": "Jordan Rivera",
+    "sortable_name": "Rivera, Jordan",
+    "last_name": "Rivera",
+    "first_name": "Jordan",
+    "short_name": "Jordan Rivera",
+    "sis_user_id": "A16503122",
+    "sis_import_id": 4402,
+    "integration_id": "TSN-A16503122",
+    "login_id": "jrivera@ucsd.edu",
+    "avatar_url": "https://ucsd.test.instructure.com/images/messages/avatar-50.png",
+    "avatar_state": "none",
+    "enrollments": [
+      {
+        "id": 102402,
+        "user_id": 91088,
+        "course_id": 54321,
+        "type": "StudentEnrollment",
+        "role": "StudentEnrollment",
+        "enrollment_state": "active",
+        "sis_user_id": "A16503122",
+        "course_section_id": 77101
+      }
+    ],
+    "email": "jrivera@ucsd.edu",
+    "locale": "en",
+    "last_login": "2026-12-16T21:40:11Z",
+    "time_zone": "America/Los_Angeles",
+    "bio": "General Biology major, Class of 2028.",
+    "pronouns": "they/them"
+  },
+  {
+    "id": 91105,
+    "name": "Liam O'Connor",
+    "sortable_name": "O'Connor, Liam",
+    "last_name": "O'Connor",
+    "first_name": "Liam",
+    "short_name": "Liam O'Connor",
+    "sis_user_id": "A16519844",
+    "sis_import_id": 4402,
+    "integration_id": "TSN-A16519844",
+    "login_id": "loconnor@ucsd.edu",
+    "avatar_url": "https://ucsd.test.instructure.com/images/messages/avatar-50.png",
+    "avatar_state": "none",
+    "enrollments": [
+      {
+        "id": 102403,
+        "user_id": 91105,
+        "course_id": 54321,
+        "type": "StudentEnrollment",
+        "role": "StudentEnrollment",
+        "enrollment_state": "active",
+        "sis_user_id": "A16519844",
+        "course_section_id": 77102
+      }
+    ],
+    "email": "loconnor@ucsd.edu",
+    "locale": "en",
+    "last_login": "2026-12-15T14:05:29Z",
+    "time_zone": "America/Los_Angeles",
+    "bio": "Human Biology major.",
+    "pronouns": "he/him"
+  }
+]

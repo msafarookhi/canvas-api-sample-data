@@ -1,0 +1,66 @@
+[
+  {
+    "id": 80412,
+    "name": "Dr. Elena Rostova",
+    "sortable_name": "Rostova, Elena",
+    "last_name": "Rostova",
+    "first_name": "Elena",
+    "short_name": "Prof. Rostova",
+    "sis_user_id": "10984512",
+    "sis_import_id": 4401,
+    "integration_id": "UCPATH-10984512",
+    "login_id": "erostova@ucsd.edu",
+    "avatar_url": "https://ucsd.test.instructure.com/images/thumbnails/80412/avatar.png",
+    "avatar_state": "approved",
+    "enrollments": [
+      {
+        "id": 99011,
+        "user_id": 80412,
+        "course_id": 54321,
+        "type": "TeacherEnrollment",
+        "role": "TeacherEnrollment",
+        "enrollment_state": "active",
+        "sis_user_id": "10984512",
+        "course_section_id": 77101
+      }
+    ],
+    "email": "erostova@ucsd.edu",
+    "locale": "en",
+    "last_login": "2026-12-16T18:22:10Z",
+    "time_zone": "America/Los_Angeles",
+    "bio": "Professor of Cell Biology, Division of Biological Sciences.",
+    "pronouns": "she/her"
+  },
+  {
+    "id": 80499,
+    "name": "Dr. Marcus Vance",
+    "sortable_name": "Vance, Marcus",
+    "last_name": "Vance",
+    "first_name": "Marcus",
+    "short_name": "Prof. Vance",
+    "sis_user_id": "10987734",
+    "sis_import_id": 4401,
+    "integration_id": "UCPATH-10987734",
+    "login_id": "mvance@ucsd.edu",
+    "avatar_url": "https://ucsd.test.instructure.com/images/messages/avatar-50.png",
+    "avatar_state": "none",
+    "enrollments": [
+      {
+        "id": 99012,
+        "user_id": 80499,
+        "course_id": 54321,
+        "type": "TeacherEnrollment",
+        "role": "TeacherEnrollment",
+        "enrollment_state": "active",
+        "sis_user_id": "10987734",
+        "course_section_id": 77101
+      }
+    ],
+    "email": "mvance@ucsd.edu",
+    "locale": "en",
+    "last_login": "2026-12-15T09:14:05Z",
+    "time_zone": "America/Los_Angeles",
+    "bio": "Associate Professor of Genetics, Division of Biological Sciences.",
+    "pronouns": "he/him"
+  }
+]
