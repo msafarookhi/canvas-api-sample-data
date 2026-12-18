@@ -1,0 +1,22 @@
+{
+  "id": 54321,
+  "name": "BILD 1 - The Cell - Fall 2026",
+  "account_id": 14,
+  "root_account_id": 1,
+  "uuid": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+  "start_at": "2026-09-24T07:00:00Z",
+  "end_at": "2026-12-12T08:00:00Z",
+  "course_code": "BILD 1",
+  "enrollment_term_id": 215,
+  "sis_course_id": "FA26-BILD1-A00",
+  "sis_import_id": 4401,
+  "workflow_state": "available",
+  "public_syllabus": false,
+  "apply_assignment_group_weights": true,
+  "calendar": {
+    "ics": "https://ucsd.test.instructure.com/feeds/calendars/course_abc123.ics"
+  },
+  "time_zone": "America/Los_Angeles",
+  "blueprint": false,
+  "template": false
+}

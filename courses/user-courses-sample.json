@@ -1,0 +1,86 @@
+[
+  {
+    "id": 54321,
+    "name": "BILD 1 - The Cell - Fall 2026",
+    "account_id": 14,
+    "uuid": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "start_at": "2026-09-24T07:00:00Z",
+    "end_at": "2026-12-12T08:00:00Z",
+    "course_code": "BILD 1",
+    "default_view": "modules",
+    "enrollment_term_id": 215,
+    "sis_course_id": "FA26-BILD1-A00",
+    "integration_id": null,
+    "sis_import_id": 4401,
+    "workflow_state": "available",
+    "restrict_enrollments_to_course_dates": true,
+    "time_zone": "America/Los_Angeles",
+    "enrollments": [
+      {
+        "id": 99011,
+        "type": "teacher",
+        "role": "TeacherEnrollment",
+        "role_id": 4,
+        "user_id": 80412,
+        "enrollment_state": "active"
+      }
+    ],
+    "total_students": 3
+  },
+  {
+    "id": 54322,
+    "name": "BICD 100 - Genetics - Fall 2026",
+    "account_id": 14,
+    "uuid": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
+    "start_at": "2026-09-24T07:00:00Z",
+    "end_at": "2026-12-12T08:00:00Z",
+    "course_code": "BICD 100",
+    "default_view": "syllabus",
+    "enrollment_term_id": 215,
+    "sis_course_id": "FA26-BICD100-B00",
+    "integration_id": null,
+    "sis_import_id": 4401,
+    "workflow_state": "available",
+    "restrict_enrollments_to_course_dates": true,
+    "time_zone": "America/Los_Angeles",
+    "enrollments": [
+      {
+        "id": 99024,
+        "type": "teacher",
+        "role": "TeacherEnrollment",
+        "role_id": 4,
+        "user_id": 80412,
+        "enrollment_state": "active"
+      }
+    ],
+    "total_students": 0
+  },
+  {
+    "id": 54389,
+    "name": "BIBC 102 - Metabolic Biochemistry - Winter 2027",
+    "account_id": 14,
+    "uuid": "c3d4e5f6-a7b8-9012-cdef-123456789012",
+    "start_at": "2027-01-04T08:00:00Z",
+    "end_at": "2027-03-19T07:00:00Z",
+    "course_code": "BIBC 102",
+    "default_view": "modules",
+    "enrollment_term_id": 216,
+    "sis_course_id": "WI27-BIBC102-A00",
+    "integration_id": null,
+    "sis_import_id": 4418,
+    "workflow_state": "unpublished",
+    "restrict_enrollments_to_course_dates": true,
+    "time_zone": "America/Los_Angeles",
+    "enrollments": [
+      {
+        "id": 99088,
+        "type": "teacher",
+        "role": "TeacherEnrollment",
+        "role_id": 4,
+        "user_id": 80499,
+        "enrollment_state": "invited"
+      }
+    ],
+    "total_students": 0
+  }
+]
