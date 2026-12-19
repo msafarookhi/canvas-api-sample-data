@@ -1,0 +1,16 @@
+{
+  "id": 501,
+  "title": "BILD 1 Lab Report Rubric",
+  "context_id": 54321,
+  "context_type": "Course",
+  "points_possible": 50.0,
+  "associations": [
+    {
+      "id": 8801,
+      "rubric_id": 501,
+      "association_id": 70101,
+      "association_type": "Assignment",
+      "use_for_grading": true
+    }
+  ]
+}

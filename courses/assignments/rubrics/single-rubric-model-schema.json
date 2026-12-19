@@ -1,0 +1,62 @@
+{
+  "id": 0,
+  "title": "",
+  "context_id": 0,
+  "context_type": "",
+  "points_possible": 0,
+  "reusable": false,
+  "read_only": false,
+  "free_form_criterion_comments": false,
+  "hide_score_total": false,
+  "data": [
+    {
+      "id": "",
+      "description": "",
+      "long_description": "",
+      "points": 0,
+      "criterion_use_range": false,
+      "ratings": [
+        {
+          "id": "",
+          "criterion_id": "",
+          "description": "",
+          "long_description": "",
+          "points": 0
+        }
+      ]
+    }
+  ],
+  "assessments": [
+    {
+      "id": 0,
+      "rubric_id": 0,
+      "rubric_association_id": 0,
+      "score": 0,
+      "artifact_type": "",
+      "artifact_id": 0,
+      "artifact_attempt": 0,
+      "assessment_type": "",
+      "assessor_id": 0,
+      "data": [
+        "object"
+      ],
+      "comments": [
+        ""
+      ]
+    }
+  ],
+  "associations": [
+    {
+      "id": 0,
+      "rubric_id": 0,
+      "association_id": 0,
+      "association_type": "",
+      "use_for_grading": false,
+      "summary_data": "",
+      "purpose": "",
+      "hide_score_total": false,
+      "hide_points": false,
+      "hide_outcome_results": false
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+[
+  {
+    "id": 70101,
+    "name": "Lab 1: Microscopy and Cellular Organelles",
+    "description": "<p>Submit a annotated report comparing prokaryotic and eukaryotic organelles observed during Lab 1.</p>",
+    "created_at": "2026-09-25T16:00:00Z",
+    "updated_at": "2026-10-01T11:30:00Z",
+    "due_at": "2026-10-09T06:59:59Z",
+    "lock_at": "2026-10-16T06:59:59Z",
+    "unlock_at": "2026-09-28T07:00:00Z",
+    "course_id": 54321,
+    "assignment_group_id": 3101,
+    "points_possible": 50.0,
+    "grading_type": "points",
+    "submission_types": ["online_upload"],
+    "allowed_extensions": ["pdf", "docx"],
+    "published": true,
+    "workflow_state": "published",
+    "use_rubric_for_grading": true,
+    "rubric_settings": {
+      "id": 501,
+      "title": "BILD 1 Lab Report Rubric",
+      "points_possible": 50.0
+    },
+    "html_url": "https://ucsd.test.instructure.com/courses/54321/assignments/70101"
+  },
+  {
+    "id": 70102,
+    "name": "Problem Set 2: Membrane Transport & Osmosis",
+    "description": "<p>Complete the quantitative problems on tonicity, diffusion rates, and active transport pumps.</p>",
+    "created_at": "2026-10-05T14:00:00Z",
+    "updated_at": "2026-10-05T14:00:00Z",
+    "due_at": "2026-10-19T06:59:59Z",
+    "lock_at": null,
+    "unlock_at": "2026-10-06T07:00:00Z",
+    "course_id": 54321,
+    "assignment_group_id": 3102,
+    "points_possible": 25.0,
+    "grading_type": "points",
+    "submission_types": ["online_text_entry", "online_upload"],
+    "allowed_extensions": ["pdf"],
+    "published": true,
+    "workflow_state": "published",
+    "use_rubric_for_grading": false,
+    "rubric_settings": null,
+    "html_url": "https://ucsd.test.instructure.com/courses/54321/assignments/70102"
+  },
+  {
+    "id": 70103,
+    "name": "Draft: Cellular Respiration Case Study",
+    "description": "<p>Draft outline for the final mitochondrial dysfunction analysis.</p>",
+    "created_at": "2026-11-01T18:00:00Z",
+    "updated_at": "2026-11-01T18:00:00Z",
+    "due_at": "2026-11-20T06:59:59Z",
+    "lock_at": null,
+    "unlock_at": null,
+    "course_id": 54321,
+    "assignment_group_id": 3101,
+    "points_possible": 100.0,
+    "grading_type": "letter_grade",
+    "submission_types": ["online_upload"],
+    "allowed_extensions": ["pdf"],
+    "published": false,
+    "workflow_state": "unpublished",
+    "use_rubric_for_grading": true,
+    "rubric_settings": {
+      "id": 502,
+      "title": "Case Study Rubric",
+      "points_possible": 100.0
+    },
+    "html_url": "https://ucsd.test.instructure.com/courses/54321/assignments/70103"
+  }
+]

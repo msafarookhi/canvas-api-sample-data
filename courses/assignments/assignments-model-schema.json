@@ -1,0 +1,183 @@
+[
+  {
+    "id": 0,
+    "name": "",
+    "description": "",
+    "created_at": "datetime",
+    "updated_at": "datetime",
+    "due_at": "datetime",
+    "lock_at": "datetime",
+    "unlock_at": "datetime",
+    "has_overrides": false,
+    "all_dates": [
+      {
+        "id": 0,
+        "base": false,
+        "title": "",
+        "due_at": "datetime",
+        "unlock_at": "datetime",
+        "lock_at": "datetime"
+      }
+    ],
+    "course_id": 0,
+    "html_url": "",
+    "submissions_download_url": "",
+    "assignment_group_id": 0,
+    "due_date_required": false,
+    "allowed_extensions": [
+      ""
+    ],
+    "max_name_length": 0,
+    "turnitin_enabled": false,
+    "vericite_enabled": false,
+    "turnitin_settings": {
+      "originality_report_visibility": "",
+      "s_paper_check": false,
+      "internet_check": false,
+      "journal_check": false,
+      "exclude_biblio": false,
+      "exclude_quoted": false,
+      "exclude_small_matches_type": "",
+      "exclude_small_matches_value": 0
+    },
+    "grade_group_students_individually": false,
+    "external_tool_tag_attributes": {
+      "url": "",
+      "new_tab": false,
+      "resource_link_id": ""
+    },
+    "peer_reviews": false,
+    "automatic_peer_reviews": false,
+    "peer_review_count": 0,
+    "peer_reviews_assign_at": "datetime",
+    "intra_group_peer_reviews": false,
+    "group_category_id": 0,
+    "needs_grading_count": 0,
+    "needs_grading_count_by_section": [
+      {
+        "section_id": "",
+        "needs_grading_count": 0
+      }
+    ],
+    "position": 0,
+    "post_to_sis": false,
+    "integration_id": "",
+    "integration_data": "object",
+    "points_possible": 0,
+    "submission_types": [
+      ""
+    ],
+    "has_submitted_submissions": false,
+    "grading_type": "",
+    "grading_standard_id": 0,
+    "published": false,
+    "unpublishable": false,
+    "only_visible_to_overrides": false,
+    "locked_for_user": false,
+    "lock_info": {
+      "asset_string": "",
+      "unlock_at": "datetime",
+      "lock_at": "datetime",
+      "context_module": "",
+      "manually_locked": false
+    },
+    "lock_explanation": "",
+    "quiz_id": 0,
+    "anonymous_submissions": false,
+    "discussion_topic": "DiscussionTopic",
+    "freeze_on_copy": false,
+    "frozen": false,
+    "frozen_attributes": [
+      ""
+    ],
+    "submission": "Submission",
+    "use_rubric_for_grading": false,
+    "rubric_settings": "object",
+    "rubric": [
+      {
+        "points": 0,
+        "id": "",
+        "learning_outcome_id": "",
+        "vendor_guid": "",
+        "description": "",
+        "long_description": "",
+        "criterion_use_range": false,
+        "ratings": [
+          {
+            "points": 0,
+            "id": "",
+            "description": "",
+            "long_description": ""
+          }
+        ],
+        "ignore_for_scoring": false
+      }
+    ],
+    "assignment_visibility": [
+      0
+    ],
+    "overrides": [
+      {
+        "id": 0,
+        "assignment_id": 0,
+        "quiz_id": 0,
+        "context_module_id": 0,
+        "discussion_topic_id": 0,
+        "wiki_page_id": 0,
+        "attachment_id": 0,
+        "student_ids": [
+          0
+        ],
+        "group_id": 0,
+        "course_section_id": 0,
+        "title": "",
+        "due_at": "datetime",
+        "all_day": false,
+        "all_day_date": "datetime",
+        "unlock_at": "datetime",
+        "lock_at": "datetime"
+      }
+    ],
+    "omit_from_final_grade": false,
+    "hide_in_gradebook": false,
+    "moderated_grading": false,
+    "grader_count": 0,
+    "final_grader_id": 0,
+    "grader_comments_visible_to_graders": false,
+    "graders_anonymous_to_graders": false,
+    "grader_names_visible_to_final_grader": false,
+    "anonymous_grading": false,
+    "allowed_attempts": 0,
+    "post_manually": false,
+    "score_statistics": {
+      "min": 0,
+      "max": 0,
+      "mean": 0,
+      "upper_q": 0,
+      "median": 0,
+      "lower_q": 0
+    },
+    "can_submit": false,
+    "ab_guid": [
+      ""
+    ],
+    "academic_integrity_pledge": "",
+    "annotatable_attachment_id": 0,
+    "anonymize_students": false,
+    "require_lockdown_browser": false,
+    "important_dates": false,
+    "muted": false,
+    "anonymous_peer_reviews": false,
+    "anonymous_instructor_annotations": false,
+    "graded_submissions_exist": false,
+    "is_quiz_assignment": false,
+    "in_closed_grading_period": false,
+    "can_duplicate": false,
+    "original_course_id": 0,
+    "original_assignment_id": 0,
+    "original_lti_resource_link_id": 0,
+    "original_assignment_name": "",
+    "original_quiz_id": 0,
+    "workflow_state": ""
+  }
+]
