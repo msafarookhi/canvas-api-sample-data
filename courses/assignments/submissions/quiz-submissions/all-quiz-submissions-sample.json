@@ -1,0 +1,19 @@
+{
+  "quiz_submissions": [
+    {
+      "id": 60101,
+      "quiz_id": 3001,
+      "user_id": 91042,
+      "submission_id": 60091,
+      "started_at": "2026-10-14T18:00:00Z",
+      "finished_at": "2026-10-14T18:24:12Z",
+      "attempt": 1,
+      "workflow_state": "complete",
+      "score": 18.0,
+      "kept_score": 18.0,
+      "fudge_points": 0.0,
+      "quiz_points_possible": 20.0,
+      "extra_attempts": 0
+    }
+  ]
+}

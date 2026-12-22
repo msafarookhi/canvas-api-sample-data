@@ -1,0 +1,52 @@
+[
+  {
+    "assignment_id": 0,
+    "assignment": "Assignment",
+    "course": "Course",
+    "attempt": 0,
+    "body": "",
+    "grade": "",
+    "grade_matches_current_submission": false,
+    "html_url": "",
+    "preview_url": "",
+    "score": 0,
+    "submission_comments": [
+      {
+        "id": 0,
+        "author_id": 0,
+        "author_name": "",
+        "author": "",
+        "comment": "",
+        "created_at": "datetime",
+        "edited_at": "datetime",
+        "media_comment": {
+          "content-type": "",
+          "display_name": "",
+          "media_id": "",
+          "media_type": "",
+          "url": ""
+        }
+      }
+    ],
+    "submission_type": "",
+    "submitted_at": "datetime",
+    "url": "",
+    "user_id": 0,
+    "grader_id": 0,
+    "graded_at": "datetime",
+    "user": "User",
+    "late": false,
+    "assignment_visible": false,
+    "excused": false,
+    "missing": false,
+    "late_policy_status": "",
+    "points_deducted": 0,
+    "seconds_late": 0,
+    "workflow_state": "",
+    "extra_attempts": 0,
+    "anonymous_id": "",
+    "posted_at": "datetime",
+    "read_status": "",
+    "redo_request": false
+  }
+]

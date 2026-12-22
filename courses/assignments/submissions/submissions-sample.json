@@ -1,0 +1,115 @@
+[
+  {
+    "id": 60001,
+    "assignment_id": 70101,
+    "user_id": 91042,
+    "grader_id": 80412,
+    "submitted_at": "2026-10-08T22:14:00Z",
+    "graded_at": "2026-10-10T17:45:00Z",
+    "workflow_state": "graded",
+    "submission_type": "online_upload",
+    "body": null,
+    "score": 47.0,
+    "grade": "47",
+    "posted_grade": "47",
+    "late": false,
+    "missing": false,
+    "attachments": [
+      {
+        "id": 50011,
+        "display_name": "mlin_lab1_microscopy.pdf",
+        "filename": "mlin_lab1_microscopy.pdf",
+        "content-type": "application/pdf",
+        "size": 1482910,
+        "url": "https://ucsd.test.instructure.com/files/50011/download"
+      }
+    ],
+    "submission_comments": [
+      {
+        "id": 71001,
+        "author_id": 80412,
+        "author_name": "Dr. Elena Rostova",
+        "comment": "Clear organelle comparisons and scale bars. Minor deduction on mitochondrial cristae labeling.",
+        "created_at": "2026-10-10T17:45:00Z"
+      }
+    ],
+    "rubric_assessment": {
+      "_8011": {
+        "points": 25.0,
+        "rating_id": "r_full",
+        "comments": "Accurate comparison of prokaryotic and eukaryotic structures."
+      },
+      "_8012": {
+        "points": 22.0,
+        "rating_id": "r_near",
+        "comments": "Missing one magnification label."
+      }
+    }
+  },
+  {
+    "id": 60002,
+    "assignment_id": 70101,
+    "user_id": 91088,
+    "grader_id": 81205,
+    "submitted_at": "2026-10-09T11:05:00Z",
+    "graded_at": "2026-10-11T15:20:00Z",
+    "workflow_state": "graded",
+    "submission_type": "online_upload",
+    "body": null,
+    "score": 41.5,
+    "grade": "41.5",
+    "posted_grade": "41.5",
+    "late": true,
+    "missing": false,
+    "attachments": [
+      {
+        "id": 50012,
+        "display_name": "jrivera_lab1_report.docx",
+        "filename": "jrivera_lab1_report.docx",
+        "content-type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        "size": 912400,
+        "url": "https://ucsd.test.instructure.com/files/50012/download"
+      }
+    ],
+    "submission_comments": [
+      {
+        "id": 71002,
+        "author_id": 81205,
+        "author_name": "Priya Patel",
+        "comment": "Submitted after deadline; late policy applied.",
+        "created_at": "2026-10-11T15:20:00Z"
+      }
+    ],
+    "rubric_assessment": {
+      "_8011": {
+        "points": 21.5,
+        "rating_id": "r_near",
+        "comments": "Good summary, needs more detail on ER vs. Golgi."
+      },
+      "_8012": {
+        "points": 20.0,
+        "rating_id": "r_near",
+        "comments": "Figures readable but lack unit labels."
+      }
+    }
+  },
+  {
+    "id": 60003,
+    "assignment_id": 70101,
+    "user_id": 91105,
+    "grader_id": null,
+    "submitted_at": null,
+    "graded_at": null,
+    "workflow_state": "unsubmitted",
+    "submission_type": null,
+    "body": null,
+    "score": null,
+    "grade": null,
+    "posted_grade": null,
+    "late": false,
+    "missing": true,
+    "attachments": [],
+    "submission_comments": [],
+    "rubric_assessment": null
+  }
+]
