@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Overview
 
-This repository contains static JSON sample data modeled on Canvas LMS API responses (user and course endpoints). There is no application code, package manifest, or build/test tooling - the repository is data-only.
+This repository contains static JSON sample data modeled on Canvas LMS API responses (user, course, assignment, rubric, submission, and quiz submission endpoints). There is no application code, package manifest, or build/test tooling - the repository is data-only aside from a small Node hook script in `.claude/hooks/`.
 
 ## Structure
 
@@ -15,6 +15,14 @@ This repository contains static JSON sample data modeled on Canvas LMS API respo
 - `courses/single-course-sample.json` - Sample single course object (not an array).
 - `courses/user-courses-model-schema.json` - Template array of the above course object shape.
 - `courses/user-courses-sample.json` - Sample array of three courses with expanded teacher enrollments.
+- `courses/assignments/assignments-model-schema.json` - Template array of Canvas assignment objects (type placeholders).
+- `courses/assignments/assignments-sample.json` - Sample array of three assignments for course 54321.
+- `courses/assignments/rubrics/single-rubric-model-schema.json` - Template single rubric object.
+- `courses/assignments/rubrics/single-rubric-sample.json` - Sample single rubric object (not an array).
+- `courses/assignments/submissions/submissions-model-schema.json` - Template array of submission objects.
+- `courses/assignments/submissions/submissions-sample.json` - Sample array of three submissions (graded and unsubmitted/missing).
+- `courses/assignments/submissions/quiz-submissions/all-quiz-submissions-sample.json` - Sample object wrapping a `quiz_submissions` array (no schema file).
+- `.claude/settings.json` + `.claude/hooks/sync-docs-reminder.js` - PostToolUse `Write|Edit` hook injecting a docs-sync reminder (skips docs and `.claude/`).
 - `.claude/skills/` - Project skills: `commit-msg`, `summary`, `sync-docs`.
 - `README.md` - Repository description.
 
@@ -26,4 +34,6 @@ This repository contains static JSON sample data modeled on Canvas LMS API respo
 - IDs are role-specific: instructors ~804xx, students ~910xx, enrollments ~99xxx/102xxx, SIS import IDs 4401/4402.
 - Emails, logins, and avatars use the fictional `ucsd.edu` / `ucsd.test.instructure.com` domain; timestamps are ISO 8601 UTC (`YYYY-MM-DDTHH:MM:SSZ`).
 - Course sample files: `single-course-*` are single objects, `user-courses-*` are arrays. Courses use `id` 54321 (BILD 1, Fall 2026, `available`), 54322 (BICD 100, Fall 2026, `available`), and 54389 (BIBC 102, Winter 2027, `unpublished`); `enrollment_term_id` 215/216; `sis_import_id` 4401/4418; teacher `user_id` 80412/80499; enrollments ~99xxx (`TeacherEnrollment`, `active`/`invited`); `time_zone` `America/Los_Angeles`; fictional hex UUIDs.
-- When adding sample data, follow existing field order and value formats, and keep the file valid JSON matching its top-level type (array or object).
+- Assignment and rubric samples: `assignments-*` and `submissions-*` are arrays; `single-rubric-*` are single objects. Assignments are IDs 70101-70103 (course 54321, `assignment_group_id` 3101/3102, `rubric_settings` ids 501/502); rubric 501 has `context_id` 54321 and is associated with assignment 70101.
+- Submission samples: IDs 60001-60003 for assignment 70101 (`user_id` 91042/91088/91105, `grader_id` 80412/81205/null, attachments 50011/50012, comments 71001/71002, `rubric_assessment` keys `_8011`/`_8012`, `workflow_state` `graded`/`unsubmitted`). The quiz submission sample wraps entries in a `quiz_submissions` array (id 60101, `quiz_id` 3001, `user_id` 91042, `submission_id` 60091). URLs use `ucsd.test.instructure.com`.
+- When adding sample data, follow existing field order and value formats, and keep the file valid JSON matching its top-level type (array or wrapper object).
