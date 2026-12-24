@@ -1,0 +1,23 @@
+{
+  "id": 4001,
+  "title": "Week 3: Organelle Microscopy Q&A",
+  "message": "<p>Post questions about sample prep, staining, or scale bars for Lab 1.</p>",
+  "posted_at": "2026-10-01T15:00:00Z",
+  "last_reply_at": "2026-10-08T19:12:00Z",
+  "discussion_type": "threaded",
+  "published": true,
+  "pinned": true,
+  "locked": false,
+  "assignment_id": null,
+  "podcast_enabled": false,
+  "author": {
+    "id": 80412,
+    "display_name": "Dr. Elena Rostova"
+  },
+  "permissions": {
+    "attach": true,
+    "update": true,
+    "reply": true,
+    "delete": true
+  }
+}

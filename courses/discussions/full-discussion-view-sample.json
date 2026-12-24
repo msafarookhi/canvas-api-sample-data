@@ -1,0 +1,43 @@
+{
+  "participants": [
+    { "id": 80412, "display_name": "Dr. Elena Rostova", "html_url": "https://ucsd.test.instructure.com/courses/54321/users/80412" },
+    { "id": 81205, "display_name": "Priya Patel", "html_url": "https://ucsd.test.instructure.com/courses/54321/users/81205" },
+    { "id": 91042, "display_name": "Maya Lin", "html_url": "https://ucsd.test.instructure.com/courses/54321/users/91042" },
+    { "id": 91088, "display_name": "Jordan Rivera", "html_url": "https://ucsd.test.instructure.com/courses/54321/users/91088" }
+  ],
+  "unread_entries": [],
+  "view": [
+    {
+      "id": 12001,
+      "user_id": 91088,
+      "parent_id": null,
+      "created_at": "2026-10-07T16:40:00Z",
+      "updated_at": "2026-10-07T16:40:00Z",
+      "message": "<p>Should we export our annotated images at 300 DPI before uploading?</p>",
+      "rating_count": 1,
+      "replies": [
+        {
+          "id": 12005,
+          "user_id": 81205,
+          "parent_id": 12001,
+          "created_at": "2026-10-07T18:04:00Z",
+          "updated_at": "2026-10-07T18:04:00Z",
+          "message": "<p>Yes—include the objective magnification in the caption and keep scale bars in micrometers.</p>",
+          "rating_count": 2,
+          "replies": [
+            {
+              "id": 12009,
+              "user_id": 91042,
+              "parent_id": 12001,
+              "created_at": "2026-10-08T19:12:00Z",
+              "updated_at": "2026-10-08T19:12:00Z",
+              "message": "<p>Got it, thanks for confirming!</p>",
+              "rating_count": 1,
+              "replies": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+[
+  {
+    "id": 4001,
+    "title": "Week 3: Organelle Microscopy Q&A",
+    "message": "<p>Post questions about sample prep, staining, or scale bars for Lab 1.</p>",
+    "html_url": "https://ucsd.test.instructure.com/courses/54321/discussion_topics/4001",
+    "posted_at": "2026-10-01T15:00:00Z",
+    "last_reply_at": "2026-10-08T19:12:00Z",
+    "require_initial_post": false,
+    "user_can_see_posts": true,
+    "discussion_subentry_count": 3,
+    "read_state": "read",
+    "unread_count": 0,
+    "subscribed": true,
+    "subscription_hold": "",
+    "assignment_id": 70101,
+    "delayed_post_at": null,
+    "published": true,
+    "lock_at": "2026-10-16T06:59:59Z",
+    "locked": false,
+    "pinned": true,
+    "locked_for_user": false,
+    "lock_info": null,
+    "lock_explanation": "",
+    "user_name": "Dr. Elena Rostova",
+    "topic_children": [
+      12001
+    ],
+    "group_topic_children": [],
+    "root_topic_id": 4001,
+    "podcast_url": "",
+    "discussion_type": "threaded",
+    "group_category_id": 0,
+    "attachments": [
+      {
+        "content-type": "application/pdf",
+        "url": "https://ucsd.test.instructure.com/files/50001/download",
+        "filename": "lab1_microscopy_checklist.pdf",
+        "display_name": "Lab 1 Microscopy Checklist"
+      }
+    ],
+    "permissions": {
+      "attach": true,
+      "update": true,
+      "reply": true,
+      "delete": true
+    },
+    "allow_rating": true,
+    "only_graders_can_rate": false,
+    "sort_by_rating": false,
+    "sort_order": "asc",
+    "sort_order_locked": false,
+    "expand": true,
+    "expand_locked": false
+  },
+  {
+    "id": 4002,
+    "title": "Case Study Peer Critique: Mitochondrial Dysfunction",
+    "message": "<p>Share one takeaway from your draft outline and reply to at least one classmate.</p>",
+    "html_url": "https://ucsd.test.instructure.com/courses/54321/discussion_topics/4002",
+    "posted_at": "2026-11-05T17:00:00Z",
+    "last_reply_at": "2026-11-07T20:30:00Z",
+    "require_initial_post": true,
+    "user_can_see_posts": true,
+    "discussion_subentry_count": 1,
+    "read_state": "unread",
+    "unread_count": 1,
+    "subscribed": false,
+    "subscription_hold": "initial_post_required",
+    "assignment_id": 70103,
+    "delayed_post_at": "2026-11-05T17:00:00Z",
+    "published": true,
+    "lock_at": "2026-11-22T07:59:59Z",
+    "locked": true,
+    "pinned": false,
+    "locked_for_user": true,
+    "lock_info": {
+      "asset_string": "discussion_topic_4002",
+      "lock_at": "2026-11-22T07:59:59Z"
+    },
+    "lock_explanation": "This topic is locked as of Nov 22, 2026.",
+    "user_name": "Dr. Marcus Vance",
+    "topic_children": [],
+    "group_topic_children": [
+      {
+        "id": 400201,
+        "group_id": 901
+      }
+    ],
+    "root_topic_id": 4002,
+    "podcast_url": "",
+    "discussion_type": "side_comment",
+    "group_category_id": 12,
+    "attachments": [],
+    "permissions": {
+      "attach": false,
+      "update": false,
+      "reply": false,
+      "delete": false
+    },
+    "allow_rating": false,
+    "only_graders_can_rate": true,
+    "sort_by_rating": false,
+    "sort_order": "desc",
+    "sort_order_locked": true,
+    "expand": false,
+    "expand_locked": true
+  }
+]

@@ -1,0 +1,54 @@
+[
+  {
+    "id": 0,
+    "title": "",
+    "message": "",
+    "html_url": "",
+    "posted_at": "datetime",
+    "last_reply_at": "datetime",
+    "require_initial_post": false,
+    "user_can_see_posts": false,
+    "discussion_subentry_count": 0,
+    "read_state": "",
+    "unread_count": 0,
+    "subscribed": false,
+    "subscription_hold": "",
+    "assignment_id": 0,
+    "delayed_post_at": "datetime",
+    "published": false,
+    "lock_at": "datetime",
+    "locked": false,
+    "pinned": false,
+    "locked_for_user": false,
+    "lock_info": "LockInfo",
+    "lock_explanation": "",
+    "user_name": "",
+    "topic_children": [
+      0
+    ],
+    "group_topic_children": [
+      "object"
+    ],
+    "root_topic_id": 0,
+    "podcast_url": "",
+    "discussion_type": "",
+    "group_category_id": 0,
+    "attachments": [
+      {
+        "content-type": "",
+        "url": "",
+        "filename": "",
+        "display_name": ""
+      }
+    ],
+    "permissions": "object",
+    "allow_rating": false,
+    "only_graders_can_rate": false,
+    "sort_by_rating": false,
+    "sort_order": "",
+    "sort_order_locked": false,
+    "expand": false,
+    "expand_locked": false
+  }
+]
+
