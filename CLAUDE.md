@@ -30,7 +30,6 @@ This repository contains static JSON sample data modeled on Canvas LMS API respo
 - `.claude/settings.json` + `.claude/hooks/sync-docs-reminder.js` - PostToolUse `Write|Edit` hook injecting a docs-sync reminder (skips docs and `.claude/`).
 - `.claude/skills/` - Project skills: `commit-msg`, `summary`, `sync-docs`.
 - `README.md` - Repository description.
-- `HIERARCHY.md` - Canvas API resource hierarchy overview.
 
 ## Data conventions
 
