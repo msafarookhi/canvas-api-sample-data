@@ -18,6 +18,12 @@ Static JSON sample data shaped like Canvas LMS API responses. This repository co
 - `courses/assignments/submissions/submissions-model-schema.json` - Template array of submission objects.
 - `courses/assignments/submissions/submissions-sample.json` - Sample array of three submissions (graded and unsubmitted/missing).
 - `courses/assignments/submissions/quiz-submissions/all-quiz-submissions-sample.json` - Sample quiz submissions list (`quiz_submissions` array).
+- `courses/discussions/discussion-topics-model-schema.json` - Template array of Canvas discussion topic objects.
+- `courses/discussions/discussion-topics-sample.json` - Sample array of two discussion topics for course 54321.
+- `courses/discussions/single-discussion-topics.-sample.json` - Sample single discussion topic object (filename contains a stray dot before `-sample`).
+- `courses/discussions/full-discussion-view-sample.json` - Sample full discussion view object (`participants`, `unread_entries`, nested `view`/replies).
+- `courses/discussions/specific-entry-replies-sample.json` - Sample array of replies to a specific discussion entry.
 - `.claude/settings.json` / `.claude/hooks/` - PostToolUse hook that reminds Claude to sync these docs when project files change.
+- `HIERARCHY.md` - Canvas API resource hierarchy overview and tree diagram.
 
 See `CLAUDE.md` for data conventions used when adding new samples.
