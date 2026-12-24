@@ -32,6 +32,7 @@ Static JSON sample data shaped like Canvas LMS API responses. This repository co
 ### Tooling
 
 - `.claude/settings.json` / `.claude/hooks/` - PostToolUse hook that reminds Claude to sync these docs when project files change.
+- `.claude/skills/` - Project skills: `commit-msg`, `summary`, `sync-docs`.
 
 ## Canvas LMS API Hierarchy
 

@@ -29,7 +29,7 @@ This repository contains static JSON sample data modeled on Canvas LMS API respo
 - `courses/discussions/specific-entry-replies-sample.json` - Sample array of replies to a discussion entry.
 - `.claude/settings.json` + `.claude/hooks/sync-docs-reminder.js` - PostToolUse `Write|Edit` hook injecting a docs-sync reminder (skips docs and `.claude/`).
 - `.claude/skills/` - Project skills: `commit-msg`, `summary`, `sync-docs`.
-- `README.md` - Repository description.
+- `README.md` - Repository description and Canvas API hierarchy overview (`Tree` and `Breakdown`).
 
 ## Data conventions
 
